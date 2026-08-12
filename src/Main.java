@@ -9,6 +9,10 @@ public class Main {
 //        1.Write a program that prints the numbers from 1 to 100 such that:
 //        If the number is a multiple of 3, you need to print "Fizz" instead of that
 //        number.
+//        If the number is a multiple of 5, you need to print "Buzz" instead of that
+//        number.
+//        If the number is a multiple of both 3 and 5, you need to print "FizzBuzz"
+//        instead of that number.
         System.out.println("*****************************************");
         System.out.println("--prints Numbers from 1 to 100 with Fizz word for number 3 duplicate and FizzBuzz for numbers 3 & 5 duplicate--");
         for (int i = 1 ; i <101 ; i ++){
@@ -21,10 +25,7 @@ public class Main {
         }
 
 
-//        If the number is a multiple of 5, you need to print "Buzz" instead of that
-//        number.
-//        If the number is a multiple of both 3 and 5, you need to print "FizzBuzz"
-//        instead of that number.
+
 
 
 //        2.Write a Java program to reverse a string.
