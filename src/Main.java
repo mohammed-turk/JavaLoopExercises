@@ -6,6 +6,7 @@ public class Main {
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
+
 //        1.Write a program that prints the numbers from 1 to 100 such that:
 //        If the number is a multiple of 3, you need to print "Fizz" instead of that
 //        number.
@@ -13,6 +14,7 @@ public class Main {
 //        number.
 //        If the number is a multiple of both 3 and 5, you need to print "FizzBuzz"
 //        instead of that number.
+
         System.out.println("*****************************************");
         System.out.println("--prints Numbers from 1 to 100 with Fizz word for number 3 duplicate and FizzBuzz for numbers 3 & 5 duplicate--");
         for (int i = 1 ; i <101 ; i ++){
@@ -24,13 +26,10 @@ public class Main {
                 System.out.println(i);
         }
 
-
-
-
-
 //        2.Write a Java program to reverse a string.
 //        Test Data: Input a string: The quick brown fox Expected Output: Reverse
 //        string: xof nworb kciuq ehT
+
         System.out.println("*****************************************");
         System.out.println("--String reversing--");
         System.out.println("Enter a sentence: ");
@@ -45,6 +44,7 @@ public class Main {
 
 //        3.Write a program to find the factorial value of any number entered
 //        through the keyboard.
+
         System.out.println("--Factorial--");
         System.out.println("Enter a number: ");
         int factorial = scanner.nextInt();
@@ -58,9 +58,6 @@ public class Main {
             multiplication *= i;
         }
         System.out.println("Factorial of " + factorial + " = " + multiplication);
-
-
-
 
 //        4.Two numbers are entered through the keyboard. Write a program to find
 //        the value of one number raised to the power of another. (Do not use Java
@@ -86,7 +83,6 @@ public class Main {
         else
             System.out.println("result is " + result);
 
-
 //        5.Write a program that reads a set of integers, and then prints the sum of
 //        the even and odd integers.
         System.out.println("*****************************************");
@@ -105,8 +101,8 @@ public class Main {
         System.out.println("sum of odd integers: " + oddSum);
         System.out.println("Sum of even integers: " + evenSum);
 
-
 //        6.Write a program that prompts the user to input a positive integer. It should then output a message indicating weather the number is prime number
+
         System.out.println("*****************************************");
         System.out.println("--prime number--");
         System.out.println("Enter a number");
@@ -115,7 +111,6 @@ public class Main {
         for (int i = prime-1 ; i > 1; i--){
             if (prime % i == 0)
                 divisors++;
-
         }
         if (divisors > 2)
             System.out.println("It is not a prime number");
@@ -137,6 +132,7 @@ public class Main {
 //        Day1
 //        Day2
 //        ...
+
         System.out.println("*****************************************");
         System.out.println("--Weeks and days--");
         for (int i = 1; i <=4; i ++){
@@ -145,13 +141,13 @@ public class Main {
                 System.out.println("Day " + j);
             }
         }
+
 //        8.Write a program thats check if the word is a palindrome or not. hint: A
 //        string is said to be a palindrome if it is the same if we start reading it from
 //        left to right or right to left.
 
         System.out.println("*****************************************");
         System.out.println("--is palindrome--");
-
         System.out.println("Enter a word: ");
         scanner.nextLine();
         String palindrome = scanner.nextLine();
@@ -172,17 +168,10 @@ public class Main {
                     break;
                 }
         }
-
-
         }
         if (isPalindrome)
             System.out.println("It is a palindrome");
         else
             System.out.println("It is not a palindrome");
-
-
-
-
-
     }
 }
